@@ -101,5 +101,18 @@ src="https://files.catbox.moe/2hwd16.png">
 
 </details>
 
+</details>
+
+
+<details closed>
+   <summary>$\color{#57523e}{Silly moment}$</summary>
+
+ 
+![](https://file.garden/afCBSomVkE7pGBM5/dawdawdaw.png)
+
+</details>
+
+
 
 <br>[<sub>@ponytown-nominations</sub>](https://github.com/ponytown-nominations) [<sub>@pt-medals</sub>](https://github.com/pt-medals) [<sub>@pt-walk-of-fame</sub>](https://github.com/pt-walk-of-fame) [<sub>@ponyachievements](https://github.com/ponychievements) [<sub>@pt-fashion</sub>](https://github.com/pt-fashion) [<sub>@cosplaytown</sub>](https://github.com/cosplaytown) [<sub>@pt-nominations</sub>](https://github.com/pt-nominations) [<sub>@pt-everypony</sub>](https://github.com/pt-everypony) <br>
+
